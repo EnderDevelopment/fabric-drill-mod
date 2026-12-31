@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "drillmod",
+  "version": "1.0.0",
+  "name": "Drill Mod",
+  "description": "Mining drills that break a 3x3 area.",
+  "authors": ["EnderDevelopment"],
+  "environment": "*",
+  "entrypoints": {"main": ["com.enderdevelopment.drillmod.DrillMod"]},
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "26.3", "java": ">=25"}
+}
